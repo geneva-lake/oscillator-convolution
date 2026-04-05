@@ -66,7 +66,7 @@ The current matching pipeline does **not** use complex multiplication directly; 
 ```bash
 cargo run --release -- \
   --image /path/to/walking-cat.jpeg \
-  --template /path/to/clean-cat.jpg
+  --template /path/to/clean-cat.jpeg
 ```
 
 Example output:
