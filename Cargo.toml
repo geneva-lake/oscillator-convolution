@@ -1,0 +1,12 @@
+[package]
+name = "oscillator-convolution"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+image = "0.25"
+
+burn = "0.20.1"
+burn-wgpu = "0.20.1"
